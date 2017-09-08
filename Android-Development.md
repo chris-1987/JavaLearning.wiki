@@ -1,0 +1,1 @@
+1. Communication between fragments (via callback interface): https://developer.android.com/training/basics/fragments/communicating.html
