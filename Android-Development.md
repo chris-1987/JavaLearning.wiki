@@ -1,3 +1,4 @@
 * Communication between fragments (via callback interface): https://developer.android.com/training/basics/fragments/communicating.html
 * SharedPreferences and Editor: https://developer.android.com/training/basics/data-storage/shared-preferences.html#WriteSharedPreference
 * Use contract class to save data in sqlite: https://developer.android.com/training/basics/data-storage/databases.html#DbHelper
+* Use explicit and implicit intent to switch between activities in the same or different apps: https://developer.android.com/training/basics/intents/sending.html
