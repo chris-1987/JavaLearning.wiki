@@ -1,1 +1,2 @@
-1. Communication between fragments (via callback interface): https://developer.android.com/training/basics/fragments/communicating.html
+* Communication between fragments (via callback interface): https://developer.android.com/training/basics/fragments/communicating.html
+* SharedPreferences and Editor: https://developer.android.com/training/basics/data-storage/shared-preferences.html#WriteSharedPreference
