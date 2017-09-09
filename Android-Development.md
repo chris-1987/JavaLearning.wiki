@@ -11,3 +11,4 @@
 * FileProvider: https://developer.android.com/training/secure-file-sharing/setup-sharing.html#DefineProvider
 * Android Beam File Transfer (NFC communication): https://developer.android.com/training/beam-files/send-files.html
 * Invoke multi-media applications (camera, ...) in Android: https://developer.android.com/training/building-multimedia.html 
+* Thumbnail & full-size photo and bitmap scaling: https://developer.android.com/training/camera/photobasics.html#TaskGallery
