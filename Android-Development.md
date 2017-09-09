@@ -5,3 +5,4 @@
 * StartActivityForResult and CursorLoader (based on AsyncLoader): https://developer.android.com/training/basics/intents/result.html
 * IntentFilter (action, data, category): https://developer.android.com/training/basics/intents/filters.html
 * Normal and Dangerous Permission List: https://developer.android.com/guide/topics/permissions/requesting.html#normal-dangerous
+* Requesting permission group at runtime: https://developer.android.com/training/permissions/requesting.html
