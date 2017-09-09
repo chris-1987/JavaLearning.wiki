@@ -14,3 +14,4 @@
 * Thumbnail & full-size photo and bitmap scaling: https://developer.android.com/training/camera/photobasics.html#TaskGallery
 * Network Service Discovery: https://developer.android.com/reference/android/support/v4/content/FileProvider.html
 * Perform Network Operations: https://developer.android.com/training/basics/network-ops/index.html
+* PreferencesActivity Usage: https://developer.android.com/training/basics/network-ops/managing.html
