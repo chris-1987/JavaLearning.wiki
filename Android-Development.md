@@ -13,3 +13,4 @@
 * Invoke multi-media applications (camera, ...) in Android: https://developer.android.com/training/building-multimedia.html 
 * Thumbnail & full-size photo and bitmap scaling: https://developer.android.com/training/camera/photobasics.html#TaskGallery
 * Network Service Discovery: https://developer.android.com/reference/android/support/v4/content/FileProvider.html
+* Perform Network Operations: https://developer.android.com/training/basics/network-ops/index.html
