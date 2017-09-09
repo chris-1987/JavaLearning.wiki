@@ -7,3 +7,4 @@
 * Normal and Dangerous Permission List: https://developer.android.com/guide/topics/permissions/requesting.html#normal-dangerous
 * Requesting permission group at runtime: https://developer.android.com/training/permissions/requesting.html
 * Share Simple data to other apps (creatChooser, ContenProvider, MediaStore): https://developer.android.com/training/permissions/requesting.html
+* Share Files between apps: https://developer.android.com/training/secure-file-sharing/index.html
