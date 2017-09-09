@@ -3,3 +3,4 @@
 * Use contract class to save data in sqlite: https://developer.android.com/training/basics/data-storage/databases.html#DbHelper
 * Use explicit and implicit intent to switch between activities in the same or different apps: https://developer.android.com/training/basics/intents/sending.html
 * StartActivityForResult and CursorLoader (based on AsyncLoader): https://developer.android.com/training/basics/intents/result.html
+* IntentFilter (action, data, category): https://developer.android.com/training/basics/intents/filters.html
